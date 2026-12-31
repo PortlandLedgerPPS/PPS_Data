@@ -48,7 +48,7 @@ async function github(path,method='GET',data){
  return method==='GET'?retry(call):call();
 }
 async function feed(){
- const [list,publication]=await Promise.all([publicJSON(root+'/records-manifest.json'),publicJSON(root+'/api/record-archive')]);
+ const [list,publication]=await Promise.all([publicJSON(root+'/records-manifest.json?sync='+encodeURIComponent((process.env.GITHUB_RUN_ID||'local')+'-'+(process.env.GITHUB_RUN_ATTEMPT||'1'))),publicJSON(root+'/api/record-archive')]);
  assert.equal(publication.version,1);
  const visible=new Map(list.items.filter(x=>x.kind==='attachment').map(x=>[x.url,x]));
  const records=new Map();

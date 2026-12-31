@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {strict as assert} from 'node:assert';
 const root='https://www.portlandledger.org';
 const hash=data=>createHash('sha256').update(data).digest('hex');
-const manifest=await (await fetch(root+'/records-manifest.json',{redirect:'error'})).json();
+const manifest=await (await fetch(root+'/records-manifest.json?sync='+encodeURIComponent((process.env.GITHUB_RUN_ID||'local')+'-'+(process.env.GITHUB_RUN_ATTEMPT||'1')),{redirect:'error'})).json();
 const files=manifest.items.filter(x=>x.kind==='attachment');
 assert(files.length>0 && files.every(x=>/^https:\/\/www\.portlandledger\.org\/api\/record-files\/[a-f0-9-]{36}$/.test(x.url)&&Number.isSafeInteger(x.size)&&x.size>0&&x.size<=500000000));
 assert.equal(files.length,new Set(files.map(f=>f.url)).size);

@@ -15,7 +15,7 @@ let giveError=1,attempts=0,deleted=0,restored=0,run=0,changed=false,removed=fals
 let releases=[],assets=[]
 globalThis.fetch=async(url,opts={})=>{
  const json=o=>Response.json(o)
- if(url===host+'/records-manifest.json')return json({items:files.map(a=>({kind:'attachment',owner:'record:'+a.record,url:host+'/api/record-files/'+a.id,title:'test',name:'test.pdf',size:4}))})
+ if(url.split('?')[0]===host+'/records-manifest.json')return json({items:files.map(a=>({kind:'attachment',owner:'record:'+a.record,url:host+'/api/record-files/'+a.id,title:'test',name:'test.pdf',size:4}))})
  if(url===host+'/api/record-archive')return json({version:1,files:removed?files.slice(1):files})
  if(url.startsWith(host+'/api/record-files/'))return new Response(changed?'bad!':'test',{status:removed&&url.endsWith(ids[0])?404:200,headers:{'x-ledger-storage':'r2'}})
  if(url.startsWith(api+'/releases?'))return json(releases)
