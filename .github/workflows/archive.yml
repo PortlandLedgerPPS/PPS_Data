@@ -1,18 +1,27 @@
-name: Verify public record catalog
+name: Check public archive release permissions
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/archive.yml', 'archive.mjs', 'verify.mjs']
-permissions:
-  contents: read
+    paths: ['.github/workflows/archive.yml', 'archive.mjs', 'verify.mjs', 'sync.txt']
+permissions: {}
+concurrency:
+  group: public-ledger-catalog
+  cancel-in-progress: false
 jobs:
-  validate:
+  publish:
     if: github.repository == 'PortlandLedgerPPS/PPS_Data' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 110
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-      - run: node verify.mjs
+      - name: Check the public sources and generator
+        run: |
+          node verify.mjs
+          node archive.mjs --test
+      - name: Verify draft upload and removal with a temporary file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node archive.mjs --probe
