@@ -6314,6 +6314,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
   },
   {
+    "id": "b52446b8-9833-4cc6-acdc-2b2d9047383b",
+    "record": "https://www.portlandledger.org/public-records/4532d3d6-24c3-46e7-9400-dc8623c42689",
+    "documentDate": "2026-12-22",
+    "title": "Michelle DePass’s request for signatures on the Dr. Armstrong support letter (Facebook screenshot)",
+    "filename": "Michelle-DePass-Black-Portland-Armstrong-Support-Letter-Screenshot.webp",
+    "ledger": "https://www.portlandledger.org/api/record-files/b52446b8-9833-4cc6-acdc-2b2d9047383b",
+    "bytes": 89286,
+    "sha256": "4859d515925bb20855fc1026a944eb2fe5446562d2b31e685aee1a78e971f74f",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/4859d515925bb20855fc1026a944eb2fe5446562d2b31e685aee1a78e971f74f.bin"
+  },
+  {
     "id": "b57884e5-044c-4ee1-99d7-ae947b25b02b",
     "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
     "documentDate": "2026-01-28",
