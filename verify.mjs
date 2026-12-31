@@ -5,7 +5,7 @@ const root='https://www.portlandledger.org';
 const hash=data=>createHash('sha256').update(data).digest('hex');
 const manifest=await (await fetch(root+'/records-manifest.json',{redirect:'error'})).json();
 const files=manifest.items.filter(x=>x.kind==='attachment');
-assert(files.length>0 && files.every(x=>/^https:\/\/www\.portlandledger\.org\/api\/record-files\/[a-f0-9-]{36}$/.test(x.url)&&Number.isSafeInteger(x.size)&&x.size>0&&x.size<=25000000));
+assert(files.length>0 && files.every(x=>/^https:\/\/www\.portlandledger\.org\/api\/record-files\/[a-f0-9-]{36}$/.test(x.url)&&Number.isSafeInteger(x.size)&&x.size>0&&x.size<=500000000));
 assert.equal(files.length,new Set(files.map(f=>f.url)).size);
 const pilot=files.find(f=>f.url.endsWith('/7f5bba32-e343-4843-b695-da6d356ceef5'));
 if(pilot) {

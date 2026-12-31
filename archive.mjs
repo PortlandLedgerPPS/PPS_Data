@@ -23,7 +23,7 @@ const retry=async(fn,n=5)=>{
  }
 };
 async function response(url,opts={}){
- const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(90000),...opts});
+ const r=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(600000),...opts});
  if(!r.ok){
    const error=Error('HTTP '+r.status+' from '+new URL(url).hostname);
    error.fatal=[401,410,422].includes(r.status);
@@ -54,7 +54,7 @@ async function feed(){
  const records=new Map();
  for(const item of publication.files){
    assert(idPattern.test(item.id)&&digestPattern.test(item.sha256));
-   assert(Number.isInteger(item.size)&&item.size>0&&item.size<=25000000);
+   assert(Number.isInteger(item.size)&&item.size>0&&item.size<=500000000);
    assert(/^(?:[0-9]{1,32}|[a-f0-9-]{36})$/.test(item.record));
    const url=filesURL+item.id,f=visible.get(url);
    if(!f)continue; // newly published file still waiting on the static edition
