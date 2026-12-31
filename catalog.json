@@ -11,6 +11,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/d75e8fb7f1741c887b3c21624ba20929e79a3ac9caabd2c4a1d926696d116d7c.pdf"
   },
   {
+    "id": "009a2c3f-b74f-41a0-b1e8-f83855237e7b",
+    "record": "https://www.portlandledger.org/public-records/a2dab6dc-a3de-4a05-8470-32cf6c254245",
+    "documentDate": "2025-10-02",
+    "title": "State Government Accountability Hotline tracker — ODE grant administration allegation",
+    "filename": "SOS-R000297-100225-ODE-Hotline-Tracker-Excerpt.csv",
+    "ledger": "https://www.portlandledger.org/api/record-files/009a2c3f-b74f-41a0-b1e8-f83855237e7b",
+    "bytes": 762,
+    "sha256": "8f065e9b4ef7a8182ece52c72555b4bf558893359eaace127ebedb463a9cd864",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/8f065e9b4ef7a8182ece52c72555b4bf558893359eaace127ebedb463a9cd864.csv"
+  },
+  {
     "id": "009a7479-09aa-4c2f-967e-c9fca0f6d174",
     "record": "https://www.portlandledger.org/public-records/24df1824-e9ee-4b8e-b89e-c99659dfba06",
     "documentDate": "2026-07-01",
@@ -53,6 +64,17 @@
     "bytes": 223482,
     "sha256": "97531bf6c65db8582b3c6313687da63639f6a9e4d22d05237b31cd34b9554535",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/97531bf6c65db8582b3c6313687da63639f6a9e4d22d05237b31cd34b9554535.xlsx"
+  },
+  {
+    "id": "016c8043-b2c7-48a0-be1b-0afbcc61a91b",
+    "record": "https://www.portlandledger.org/public-records/ec8d4c86-e9d1-45da-b17f-fecebbe236ad",
+    "documentDate": "2026-01-07",
+    "title": "PPS requests extension of FY2024-25 financial audit filing deadline",
+    "filename": "PPS-FY2025-Audit-Extension-2026-01-07.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/016c8043-b2c7-48a0-be1b-0afbcc61a91b",
+    "bytes": 296709,
+    "sha256": "6a97ac1364eda0f055b3a3490d67b01690c5f3e0dbd54adbe09104a12a4163e0",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/6a97ac1364eda0f055b3a3490d67b01690c5f3e0dbd54adbe09104a12a4163e0.pdf"
   },
   {
     "id": "01776694-b811-4a6d-bcc8-f2201c486a22",
@@ -834,6 +856,28 @@
     "bytes": 54283,
     "sha256": "81ba5ec08adeb7a1ef048384c2c74218d0473cd9d88d41baf877ec664ff6c464",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/81ba5ec08adeb7a1ef048384c2c74218d0473cd9d88d41baf877ec664ff6c464.pdf"
+  },
+  {
+    "id": "18bacd2b-0729-4d07-acaf-4856042ee90a",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp150-164.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/18bacd2b-0729-4d07-acaf-4856042ee90a",
+    "bytes": 1977596,
+    "sha256": "f2b03d0a1be5edd2e36cac2a489da475716906234d6f73dd1c5d9f467d3adae0",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/f2b03d0a1be5edd2e36cac2a489da475716906234d6f73dd1c5d9f467d3adae0.pdf"
+  },
+  {
+    "id": "18de2db4-223d-4b89-91e3-d686a176e14f",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp092-099.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/18de2db4-223d-4b89-91e3-d686a176e14f",
+    "bytes": 2529093,
+    "sha256": "ce6ffa43dd31f490038168f000007ce68899ed7594ec5b8013a106460a6f3633",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/ce6ffa43dd31f490038168f000007ce68899ed7594ec5b8013a106460a6f3633.pdf"
   },
   {
     "id": "18fffa99-efb3-461a-9a26-b16191abb940",
@@ -1815,6 +1859,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/fea1a1ca13e5d9bc69ca1eebd39a8f74cd6b96cf68cc3df07c4c6daf86da5c1a.pdf"
   },
   {
+    "id": "2eda0ea2-e722-44d3-b538-df575116b4a0",
+    "record": "https://www.portlandledger.org/public-records/e9471c56-8c26-4bf2-9915-9d85e690f891",
+    "documentDate": "2021-03-24",
+    "title": "NW Metals air permit response to public comments — Sitton, George and Roosevelt schools",
+    "filename": "DEQ-NW-Metals-Response-to-Comments-2021-03-24-pp028-037.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/2eda0ea2-e722-44d3-b538-df575116b4a0",
+    "bytes": 2245751,
+    "sha256": "3f6446f55cd05f0e2347b3c06698ffffd70d3b348b30c8a2cfd196bbe4552373",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/3f6446f55cd05f0e2347b3c06698ffffd70d3b348b30c8a2cfd196bbe4552373.pdf"
+  },
+  {
     "id": "2f3aee2b-0a31-4be2-af9d-988706903d48",
     "record": "https://www.portlandledger.org/public-records/73564239980758",
     "documentDate": "2026-03-10",
@@ -2077,6 +2132,17 @@
     "bytes": 2032268,
     "sha256": "5fbd7a4a377fadd72d90abb9a2a07ecc2370f6ea0765b11052a09e7c4f9127c2",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/5fbd7a4a377fadd72d90abb9a2a07ecc2370f6ea0765b11052a09e7c4f9127c2.pdf"
+  },
+  {
+    "id": "3766e2c4-f6bb-4ced-8f1a-83061e5fd9c8",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp100-118.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/3766e2c4-f6bb-4ced-8f1a-83061e5fd9c8",
+    "bytes": 2348712,
+    "sha256": "b405dcc413157f857e4c2b96a16582a4ede1a1951d24eefda184859b34aad4e1",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/b405dcc413157f857e4c2b96a16582a4ede1a1951d24eefda184859b34aad4e1.pdf"
   },
   {
     "id": "378748b2-9115-47db-bc75-388f7903cc3a",
@@ -2695,6 +2761,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/86d46022bfd3c033601c09108b8f4c9508608e9046eef27e6942cf45fd8020ff.pdf"
   },
   {
+    "id": "4bc80ead-0ac3-46a3-9d0e-a0b3c8f3aaa0",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp044-091.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/4bc80ead-0ac3-46a3-9d0e-a0b3c8f3aaa0",
+    "bytes": 2812718,
+    "sha256": "cdbcfcc17a22fd8cd2020f7a52f263d525cdb86f7545327be3fa6aa2d7981e22",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/cdbcfcc17a22fd8cd2020f7a52f263d525cdb86f7545327be3fa6aa2d7981e22.pdf"
+  },
+  {
     "id": "4c0fdd3a-dd2f-5f2f-b610-f05b388f7c6e",
     "record": "https://www.portlandledger.org/public-records/d8953b14-b694-47df-a438-c730a196c4be",
     "documentDate": "",
@@ -3245,6 +3322,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
   },
   {
+    "id": "5c71e4b0-cbf2-40ca-bf2d-f30fcc13ce40",
+    "record": "https://www.portlandledger.org/public-records/4f7fb256-ac39-400a-8663-f6bde8dd4f96",
+    "documentDate": "2026-06-08",
+    "title": "State Government Accountability Hotline tracker — ODE Quality Education Model and public meetings leads",
+    "filename": "SOS-R000354-060826-ODE-Hotline-Tracker-Excerpt.csv",
+    "ledger": "https://www.portlandledger.org/api/record-files/5c71e4b0-cbf2-40ca-bf2d-f30fcc13ce40",
+    "bytes": 1410,
+    "sha256": "c4474e78a32cb3e1f8bc1983c52ad7be84b2438207ce86894c2a0d503edc5191",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/c4474e78a32cb3e1f8bc1983c52ad7be84b2438207ce86894c2a0d503edc5191.csv"
+  },
+  {
     "id": "5cb7577c-6d69-4656-9c64-4600fd083f1c",
     "record": "https://www.portlandledger.org/public-records/54445039977258",
     "documentDate": "2022-08-17",
@@ -3331,6 +3419,17 @@
     "bytes": 506468,
     "sha256": "41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
+  },
+  {
+    "id": "5faa23c3-6dd3-4dbd-8f4a-79d76566c315",
+    "record": "https://www.portlandledger.org/public-records/e9471c56-8c26-4bf2-9915-9d85e690f891",
+    "documentDate": "2021-03-24",
+    "title": "NW Metals air permit response to public comments — Sitton, George and Roosevelt schools",
+    "filename": "DEQ-NW-Metals-Response-to-Comments-2021-03-24-pp013-027.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/5faa23c3-6dd3-4dbd-8f4a-79d76566c315",
+    "bytes": 2416585,
+    "sha256": "c4cbd1031297f3027578b642f9f5613a9bddccf4ea53ea0bf44af74d6d64dd01",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/c4cbd1031297f3027578b642f9f5613a9bddccf4ea53ea0bf44af74d6d64dd01.pdf"
   },
   {
     "id": "601c51f2-08b9-40c4-86f2-12d2d05f94bd",
@@ -4114,6 +4213,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/28b2b1d3470259e0eb2e6743c3c92134ef00fdece1b588f07f50c29715943e8d.pdf"
   },
   {
+    "id": "78a5bfde-622c-4d81-954f-64445a3e519d",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp021-030.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/78a5bfde-622c-4d81-954f-64445a3e519d",
+    "bytes": 2809477,
+    "sha256": "67c1b534ed775112a54c8cddc002750fce7278400db342fe62036ca0a72cdced",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/67c1b534ed775112a54c8cddc002750fce7278400db342fe62036ca0a72cdced.pdf"
+  },
+  {
     "id": "793e96d0-da51-514f-a4ea-80d75e03c4cc",
     "record": "https://www.portlandledger.org/public-records/d8953b14-b694-47df-a438-c730a196c4be",
     "documentDate": "",
@@ -4277,6 +4387,17 @@
     "bytes": 174002,
     "sha256": "c6d455847b1ebc44c3d1b426e3393014d20dee76b9f7436432e96fa399b67d52",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/c6d455847b1ebc44c3d1b426e3393014d20dee76b9f7436432e96fa399b67d52.pdf"
+  },
+  {
+    "id": "7dfebcba-0f3e-4a36-8e9e-67497186fd14",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp167-170.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/7dfebcba-0f3e-4a36-8e9e-67497186fd14",
+    "bytes": 944926,
+    "sha256": "0726523bfec930a8efbc67120f7fefc915360e891456569c27993bf75673c846",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/0726523bfec930a8efbc67120f7fefc915360e891456569c27993bf75673c846.pdf"
   },
   {
     "id": "7e016f0e-fdf6-5bb1-9369-6caacb78b5a3",
@@ -4818,6 +4939,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/cc0702899450b24ba4736e7c9caaa8133ded52724b82743e70fa388727b4f9e0.pdf"
   },
   {
+    "id": "8e9db96b-c4d0-4d98-95df-85de62560a6d",
+    "record": "https://www.portlandledger.org/public-records/e9471c56-8c26-4bf2-9915-9d85e690f891",
+    "documentDate": "2021-03-24",
+    "title": "NW Metals air permit response to public comments — Sitton, George and Roosevelt schools",
+    "filename": "DEQ-NW-Metals-Response-to-Comments-2021-03-24-pp001-012.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/8e9db96b-c4d0-4d98-95df-85de62560a6d",
+    "bytes": 2561922,
+    "sha256": "68c8ce9324da1ef02bb1cdf96e8cb4b0dc4b5b5ce87effa898360bc8dd93f4d3",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/68c8ce9324da1ef02bb1cdf96e8cb4b0dc4b5b5ce87effa898360bc8dd93f4d3.pdf"
+  },
+  {
     "id": "8eda0f8a-93c3-4239-832f-39c7c442addd",
     "record": "https://www.portlandledger.org/public-records/61138039978358",
     "documentDate": "2023-11-18",
@@ -5157,6 +5289,17 @@
     "bytes": 506468,
     "sha256": "41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
+  },
+  {
+    "id": "984beff1-a7c7-4b36-99f0-9015df78e6f4",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp119-146.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/984beff1-a7c7-4b36-99f0-9015df78e6f4",
+    "bytes": 2513198,
+    "sha256": "1e612eb489d0eaece28d1ac9b49b247ba255c294d7e5aaffa65ee38074bc5764",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/1e612eb489d0eaece28d1ac9b49b247ba255c294d7e5aaffa65ee38074bc5764.pdf"
   },
   {
     "id": "9867755b-88b4-4413-b850-d52d7489c557",
@@ -6171,6 +6314,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
   },
   {
+    "id": "b57884e5-044c-4ee1-99d7-ae947b25b02b",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp018-020.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/b57884e5-044c-4ee1-99d7-ae947b25b02b",
+    "bytes": 1664046,
+    "sha256": "8785c2463ce8ccc73649d9688890f9a312d24e7b3d3552a694ff0c19146fc6d1",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/8785c2463ce8ccc73649d9688890f9a312d24e7b3d3552a694ff0c19146fc6d1.pdf"
+  },
+  {
     "id": "b60532c6-e3b6-421d-9f34-96ed67fb29d4",
     "record": "https://www.portlandledger.org/public-records/61253639978458",
     "documentDate": "2023-12-12",
@@ -6655,6 +6809,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/66a51564c35cf9c37202f4edd0a1936ed2554670bcc5706d1f37481d6015fda3.pdf"
   },
   {
+    "id": "c474b060-e0d6-42ad-beba-6ea674719ed2",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp009-017.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/c474b060-e0d6-42ad-beba-6ea674719ed2",
+    "bytes": 2464122,
+    "sha256": "2ebef1515bfb57ddc3afe1b7a51a6c6efd6a0a2fd60a8b5a2d2d915ce78475b5",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/2ebef1515bfb57ddc3afe1b7a51a6c6efd6a0a2fd60a8b5a2d2d915ce78475b5.pdf"
+  },
+  {
     "id": "c47c6fd0-940a-4331-92cc-efea98331750",
     "record": "https://www.portlandledger.org/public-records/ff472a83-28d0-4568-9979-c38b95526ff0",
     "documentDate": "2026-12-01",
@@ -7062,6 +7227,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/bc870f8333e4b84616135121b9537c38072cf5e9476f2c10c55a6c3f7f245957.pdf"
   },
   {
+    "id": "cf89cc61-d9a0-44ab-9d0d-76418e002e0e",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp001-008.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/cf89cc61-d9a0-44ab-9d0d-76418e002e0e",
+    "bytes": 1811333,
+    "sha256": "843e6c664adfa39ba3b92eff9cb38669824a133a5cbbe6e96f8da445a832d08a",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/843e6c664adfa39ba3b92eff9cb38669824a133a5cbbe6e96f8da445a832d08a.pdf"
+  },
+  {
     "id": "cfc398a0-fe86-4db8-8bf4-97c95ffb2da0",
     "record": "https://www.portlandledger.org/public-records/0930f229-8513-4841-b720-88647b3129a1",
     "documentDate": "2025-08-25",
@@ -7293,6 +7469,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/5702e49e53719de578722c2a2518cb5f2147170e1017fa04d8d34ee580dd49af.pdf"
   },
   {
+    "id": "d5f26307-db49-42be-8ea2-7d8dd2433c87",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp165-166.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/d5f26307-db49-42be-8ea2-7d8dd2433c87",
+    "bytes": 2683006,
+    "sha256": "1e3ee9fec659443a73d093015fe6b165ade8982b30f6828297df7fc81ca8a5ff",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/1e3ee9fec659443a73d093015fe6b165ade8982b30f6828297df7fc81ca8a5ff.pdf"
+  },
+  {
     "id": "d62fe699-0024-4ee2-b3b7-1582e1046c61",
     "record": "https://www.portlandledger.org/public-records/6522def9-496d-4f45-8658-55d1fc83f256",
     "documentDate": "2026-06-23",
@@ -7500,6 +7687,17 @@
     "bytes": 239323,
     "sha256": "e13c608cfb30beefafa384433590ad3aa06c88e9f64bd3cff02978be05c20fe0",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/e13c608cfb30beefafa384433590ad3aa06c88e9f64bd3cff02978be05c20fe0.pdf"
+  },
+  {
+    "id": "da15eb40-201b-4a25-ba01-d621d28730d5",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp147-149.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/da15eb40-201b-4a25-ba01-d621d28730d5",
+    "bytes": 2792247,
+    "sha256": "6464ca7e3dd7c23b9734ae1e2c1f3b9781ae0b6bfbfeecf3b05f9add9e7cb14a",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/6464ca7e3dd7c23b9734ae1e2c1f3b9781ae0b6bfbfeecf3b05f9add9e7cb14a.pdf"
   },
   {
     "id": "da169d4b-f9a8-475c-9e78-b1562bcacffa",
@@ -8745,6 +8943,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/d2cc6795968617dd01ac264b0b246889cac13df9dd10efee13a8ff6673b107a0.pdf"
   },
   {
+    "id": "fc8fb792-8baa-451b-9204-f4e7572b9aa4",
+    "record": "https://www.portlandledger.org/public-records/11ccf1f8-806c-4bba-a15a-f60c73ca6a3b",
+    "documentDate": "2026-01-28",
+    "title": "PPS FY2025 Annual Comprehensive Financial Report — state-filed version",
+    "filename": "PPS-FY2025-State-Filed-ACFR-searchable-pp031-043.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/fc8fb792-8baa-451b-9204-f4e7572b9aa4",
+    "bytes": 2729736,
+    "sha256": "52753a4b255c7b4a3fdc5f6dde7d4d9866abcf127ced827bc1706fd5c64f7fca",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/52753a4b255c7b4a3fdc5f6dde7d4d9866abcf127ced827bc1706fd5c64f7fca.pdf"
+  },
+  {
     "id": "fce7485c-7f28-42e5-b3bc-64a816e0ac77",
     "record": "https://www.portlandledger.org/public-records/c9b35862-2d54-4714-ae1d-0fc930f24d75",
     "documentDate": "2024-02-06",
@@ -8820,5 +9029,38 @@
     "bytes": 96943,
     "sha256": "55023fe68ff8f471689ec1c6e0a86930af72f67dae3230f09657bde521e3f883",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/55023fe68ff8f471689ec1c6e0a86930af72f67dae3230f09657bde521e3f883.pdf"
+  },
+  {
+    "id": "5f86a691-98c6-5052-a1ac-fd5cb542a3e4",
+    "record": "https://www.portlandledger.org/public-records/60967939978358",
+    "documentDate": "2023-11-28",
+    "title": "2023_11_28_Special Meeting_MINUTES PACKET for BB- overview and index to min",
+    "filename": "PPS-Special-Board-Meeting-Full-Packet-2023-11-28.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/5f86a691-98c6-5052-a1ac-fd5cb542a3e4",
+    "bytes": 68943759,
+    "sha256": "98e199e12137e58deb3e729b41b28dad3bbe982f5a7976b6c55a18f5572edc69",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/98e199e12137e58deb3e729b41b28dad3bbe982f5a7976b6c55a18f5572edc69.pdf"
+  },
+  {
+    "id": "5c23bda1-2708-5156-bffc-bd9041001662",
+    "record": "https://www.portlandledger.org/public-records/75141239980858",
+    "documentDate": "2026-06-23",
+    "title": "26_06_23 Minutes",
+    "filename": "PPS-Special-Board-Meeting-Full-Packet-2026-06-23.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/5c23bda1-2708-5156-bffc-bd9041001662",
+    "bytes": 28016221,
+    "sha256": "986c7f502f1c3329cf274b8c01b81c71286c8862f34883e215f896f60cce9799",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/986c7f502f1c3329cf274b8c01b81c71286c8862f34883e215f896f60cce9799.pdf"
+  },
+  {
+    "id": "4f01a081-6380-5e46-afa7-26cc2ff8055b",
+    "record": "https://www.portlandledger.org/public-records/d8953b14-b694-47df-a438-c730a196c4be",
+    "documentDate": "",
+    "title": "Procedeo correspondence and PPS school modernization projects",
+    "filename": "PPS-PRR-2526-102-Batch-4-Account-Emails-Complete.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/4f01a081-6380-5e46-afa7-26cc2ff8055b",
+    "bytes": 29512806,
+    "sha256": "b72b92d244fa87c657aa0db77521afa93acec7a122ced02879e9c09d20c4c465",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/b72b92d244fa87c657aa0db77521afa93acec7a122ced02879e9c09d20c4c465.pdf"
   }
 ]
