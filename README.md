@@ -6,4 +6,6 @@ One file may apply to several records. The download name uses the SHA-256 checks
 
 The catalog publisher checks approved attachments against the current public edition every day. It verifies new downloads and rechecks the full collection weekly. Use the manual workflow after an urgent correction or withdrawal. Only the live Ledger can confirm current publication status. Copies previously saved by others can remain available.
 
+Dated catalog releases include both indexes and the verification scripts in the source packages. The document files are individual downloads in the numbered releases. Shared documents have a single download URL. A corrected or withdrawn document can make an older link unavailable.
+
 The pilot PDF in this repository is retained for existing links. The catalog and its release files are the current public collection. Source documents retain their original rights and attribution.
