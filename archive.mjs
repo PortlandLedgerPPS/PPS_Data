@@ -27,7 +27,10 @@ async function response(url,opts={}){
  if(!r.ok){
    const error=Error('HTTP '+r.status+' from '+new URL(url).hostname);
    error.fatal=[401,410,422].includes(r.status);
-   error.retry=Math.min(120,Number(r.headers.get('retry-after'))||0)*1000;
+   const rateLimited=[403,429].includes(r.status);
+   const reset=Number(r.headers.get('x-ratelimit-reset'))*1000-Date.now();
+   error.retry=Math.max(rateLimited?65000:0,Math.min(600,Number(r.headers.get('retry-after'))||0)*1000);
+   if(rateLimited&&r.headers.get('x-ratelimit-remaining')==='0'&&reset>0)error.retry=Math.min(3700000,reset+5000);
    await r.body?.cancel();throw error;
  }
  return r;
@@ -165,7 +168,7 @@ for(let offset=0;offset<entries.length;offset+=25){
       const found=(await enumerate('/releases/'+r.id+'/assets')).find(x=>x.name===filename);
       if(found?.state==='uploaded')return found;
       if(found?.state==='starter'&&found.size===0)await github('/releases/assets/'+found.id,'DELETE');
-      if(/HTTP 403|HTTP 429/.test(e.message)){e.fatal=false;e.retry=65000}
+      if(/HTTP 403|HTTP 429/.test(e.message)){e.fatal=false;e.retry=Math.max(65000,e.retry||0)}
       throw e;
     }
    },8);
@@ -201,7 +204,11 @@ for(const h of new Set(withdrawn.map(x=>x.sha256))){
   await r.body?.cancel();
   assert.equal(r.status,404,'Old link still published or unavailable temporarily. Review the change.');
  }
- await github('/releases/assets/'+known.get(h).id,'DELETE');
+ const removed=known.get(h);
+ await github('/releases/assets/'+removed.id,'DELETE');
+ const probe=await fetch(api+'/releases/assets/'+removed.id,{redirect:'manual',signal:AbortSignal.timeout(20000),headers:{authorization:'Bearer '+process.env.GH_TOKEN}});
+ await probe.body?.cancel();
+ assert.equal(probe.status,404,'Removal could not be verified');
 }
 const columns=Object.keys(result[0]);
 writeFileSync('catalog.csv',[columns.join(','),...result.map(x=>columns.map(k=>csv(x[k])).join(','))].join('\r\n')+'\r\n');

@@ -1,9 +1,11 @@
-name: Check public archive release permissions
+name: Publish and verify Ledger records
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '41 11 * * *'
   push:
     branches: [main]
-    paths: ['.github/workflows/archive.yml', 'archive.mjs', 'verify.mjs', 'sync.txt']
+    paths: ['.github/workflows/archive.yml', 'archive.mjs', 'verify.mjs', 'archive.test.mjs', 'sync.txt']
 permissions: {}
 concurrency:
   group: public-ledger-catalog
@@ -21,7 +23,17 @@ jobs:
         run: |
           node verify.mjs
           node archive.mjs --test
-      - name: Verify draft upload and removal with a temporary file
+          node archive.test.mjs
+      - name: Publish approved files and verify release downloads
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node archive.mjs --probe
+          FULL_CHECK: ${{ github.event_name == 'schedule' && '0' || '1' }}
+        run: node archive.mjs
+      - name: Commit the checked catalog
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- catalog.csv catalog.json status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update verified public document catalog"
+          git push origin HEAD:main
