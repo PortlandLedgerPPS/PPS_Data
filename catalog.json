@@ -319,6 +319,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/16b84afb3eb05abc008d870940ab7a5881d2ff2cc42d16239528ba0dded86016.pdf"
   },
   {
+    "id": "09cd216e-236d-4a9b-9d88-8bd153c5f32e",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-A-Sample-Contract-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/09cd216e-236d-4a9b-9d88-8bd153c5f32e",
+    "bytes": 454132,
+    "sha256": "1cf9eefc5e164262c22acc4ad8e7c17d5949240ec1dc0c3436dee8392076695c",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/1cf9eefc5e164262c22acc4ad8e7c17d5949240ec1dc0c3436dee8392076695c.pdf"
+  },
+  {
     "id": "0a53192d-fde4-41d9-998d-abfd3471bb41",
     "record": "https://www.portlandledger.org/public-records/61179439974558",
     "documentDate": "2023-11-22",
@@ -704,6 +715,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/924d8bd2f998df7d667a663313abd50168c1a7aeb99d6a3ca3ab85b09c4e2334.pdf"
   },
   {
+    "id": "12fbeebe-0326-49b8-ad6d-40802d558aea",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-C-Reference-Sheet-PDF-Rendering-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/12fbeebe-0326-49b8-ad6d-40802d558aea",
+    "bytes": 89548,
+    "sha256": "e30162f1dcc5272a72705d04d96d17dc66cafe86838c34cb0ff79ca5740a939c",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/e30162f1dcc5272a72705d04d96d17dc66cafe86838c34cb0ff79ca5740a939c.pdf"
+  },
+  {
     "id": "14629e60-31dd-5dfe-b3aa-f13f526dbbb0",
     "record": "https://www.portlandledger.org/public-records/d8953b14-b694-47df-a438-c730a196c4be",
     "documentDate": "",
@@ -735,6 +757,17 @@
     "bytes": 216705,
     "sha256": "cd0d7ebbf70bca82fedf04aafda4e98fe62103e78ac12e4c721bf422c59d387a",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/cd0d7ebbf70bca82fedf04aafda4e98fe62103e78ac12e4c721bf422c59d387a.pdf"
+  },
+  {
+    "id": "1575e415-e80a-46ae-89fd-330738af3977",
+    "record": "https://www.portlandledger.org/public-records/4972e7df-a663-5cc6-a7f6-266182932121",
+    "documentDate": "2027-01-05",
+    "title": "2027-01-05 · Intergovernmental Affairs Committee · 12:00 PM",
+    "filename": "PPS-Intergovernmental-Affairs-Notice-2027-01-05.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/1575e415-e80a-46ae-89fd-330738af3977",
+    "bytes": 5253255,
+    "sha256": "4be3d490c55879e75d12d0135855a69f31a24af82e7e46816be334d421d4219c",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/4be3d490c55879e75d12d0135855a69f31a24af82e7e46816be334d421d4219c.pdf"
   },
   {
     "id": "161ebd21-b74c-4eee-a56a-9e9b88017aca",
@@ -1408,6 +1441,28 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/7f2577ca5379ef97bc16a8614b9306257b10d5620aef6eb11f9c58735bb851da.pdf"
   },
   {
+    "id": "24d16922-bdba-4f27-9eb3-0f5ec5b55223",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-G-Allowable-Cost-of-Work-Matrix-2026-12-22.docx",
+    "ledger": "https://www.portlandledger.org/api/record-files/24d16922-bdba-4f27-9eb3-0f5ec5b55223",
+    "bytes": 56961,
+    "sha256": "ca2afd5dd27f3eab647b497f8b95c7268b8aadc3b2be2695463119c1ff331949",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/ca2afd5dd27f3eab647b497f8b95c7268b8aadc3b2be2695463119c1ff331949.docx"
+  },
+  {
+    "id": "251df162-3cf8-4158-b0b8-3d71db0a2296",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-D-Rate-Proposal-2026-12-22.xlsx",
+    "ledger": "https://www.portlandledger.org/api/record-files/251df162-3cf8-4158-b0b8-3d71db0a2296",
+    "bytes": 9471,
+    "sha256": "e466e706bacac7e7b2b6bb28763e77168d7d45942a0ca543d4b4f5095105e8b3",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/e466e706bacac7e7b2b6bb28763e77168d7d45942a0ca543d4b4f5095105e8b3.xlsx"
+  },
+  {
     "id": "256bd47d-e14b-4170-a7cd-b00bb00b3210",
     "record": "https://www.portlandledger.org/public-records/8bc4b711-506f-45b5-8ec3-29d6e32e61f2",
     "documentDate": "2026-03-10",
@@ -1505,6 +1560,17 @@
     "bytes": 199770,
     "sha256": "aad1567037281b513cd20db43066d8ac97a10ff7b3b2818659bb8a4cc86ff1fc",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/aad1567037281b513cd20db43066d8ac97a10ff7b3b2818659bb8a4cc86ff1fc.pdf"
+  },
+  {
+    "id": "26d019c5-c07a-4667-acba-8235bc36641a",
+    "record": "https://www.portlandledger.org/public-records/8ae90a20-343c-4403-b1a8-3c94c64cc876",
+    "documentDate": "2027-01-05",
+    "title": "2027-01-05 · Teaching, Learning, and Enrollment Committee · 4:30 PM",
+    "filename": "PPS-Teaching-Learning-Enrollment-Agenda-Packet-2027-01-05.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/26d019c5-c07a-4667-acba-8235bc36641a",
+    "bytes": 4730558,
+    "sha256": "5e1ace47be4bdb01681c64e06bc1db1d545407655bed564fd7a5d0575d0cc5bc",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/5e1ace47be4bdb01681c64e06bc1db1d545407655bed564fd7a5d0575d0cc5bc.pdf"
   },
   {
     "id": "26e0449e-ce35-4e1f-8018-4cac86b345f0",
@@ -2387,6 +2453,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/92ebcb88cc4b744a8f1b230ac98c349ba8ed7e343b32117091d4365ae1dff5c0.pdf"
   },
   {
+    "id": "3d76bf79-29e6-4fe3-8b5a-0c5a1ef027f6",
+    "record": "https://www.portlandledger.org/public-records/8ae90a20-343c-4403-b1a8-3c94c64cc876",
+    "documentDate": "2027-01-05",
+    "title": "2027-01-05 · Teaching, Learning, and Enrollment Committee · 4:30 PM",
+    "filename": "PPS-Teaching-Learning-Enrollment-Notice-2027-01-05.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/3d76bf79-29e6-4fe3-8b5a-0c5a1ef027f6",
+    "bytes": 5262576,
+    "sha256": "1f267d44166850f02cde665ed75b8c8cbe0a6af6e6b01502493ec40c44726724",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/1f267d44166850f02cde665ed75b8c8cbe0a6af6e6b01502493ec40c44726724.pdf"
+  },
+  {
     "id": "3e22739d-fa9a-5e77-b25c-bbf420dc857e",
     "record": "https://www.portlandledger.org/public-records/d8953b14-b694-47df-a438-c730a196c4be",
     "documentDate": "",
@@ -2882,6 +2959,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/85c2e7ad051a3adef9e67db7ba53096cdd35daa6468608bdebff6c65beda4f2a.pdf"
   },
   {
+    "id": "4f0ea0ba-45f0-43f2-a6f8-dc1c0e8ab54b",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-D-Rate-Proposal-PDF-Rendering-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/4f0ea0ba-45f0-43f2-a6f8-dc1c0e8ab54b",
+    "bytes": 38610,
+    "sha256": "9169e461ab012e8a53b333475a71d544b324bddc82e18990e3251452457ade99",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/9169e461ab012e8a53b333475a71d544b324bddc82e18990e3251452457ade99.pdf"
+  },
+  {
     "id": "4f373754-3c29-4c8b-b75e-ef749b659ef0",
     "record": "https://www.portlandledger.org/public-records/860e403c-c47f-4fb8-adf3-db7b1737a442",
     "documentDate": "2023-10-10",
@@ -2968,6 +3056,17 @@
     "bytes": 111348,
     "sha256": "bc8e55442dd5c5e0ced8215d3a8d9d6d882f3093d3f93a19f373e4272c869e6d",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/bc8e55442dd5c5e0ced8215d3a8d9d6d882f3093d3f93a19f373e4272c869e6d.pdf"
+  },
+  {
+    "id": "50933ac8-f5d9-40f0-b0c4-c7fb72462003",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-B-Proposer-Certification-PDF-Rendering-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/50933ac8-f5d9-40f0-b0c4-c7fb72462003",
+    "bytes": 89562,
+    "sha256": "199e1776575deafb0ca63f15d6e4b52193628a61fddd268ba4b8df6a6c78986e",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/199e1776575deafb0ca63f15d6e4b52193628a61fddd268ba4b8df6a6c78986e.pdf"
   },
   {
     "id": "5104bf81-1579-44d0-bf19-21260caa661d",
@@ -3111,6 +3210,17 @@
     "bytes": 60101,
     "sha256": "2cc4b15c969b7ebe73fac40986cd6d675970ef045c1b3cbaffeac66bec8a4665",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/2cc4b15c969b7ebe73fac40986cd6d675970ef045c1b3cbaffeac66bec8a4665.pdf"
+  },
+  {
+    "id": "557504df-cc07-4609-af77-97248bcb9082",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-G-Allowable-Cost-of-Work-Matrix-PDF-Rendering-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/557504df-cc07-4609-af77-97248bcb9082",
+    "bytes": 474718,
+    "sha256": "90d0a610662d718f75a0917b398f3d911d3d00c4b398586db3c28ee82b3f2e37",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/90d0a610662d718f75a0917b398f3d911d3d00c4b398586db3c28ee82b3f2e37.pdf"
   },
   {
     "id": "56faa96e-062f-41cb-b61c-538e797d7a10",
@@ -3872,6 +3982,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/913801a08979d2bf03d0369706413cceba487682f9c99a104f392e3d9564eac8.pdf"
   },
   {
+    "id": "6c73b0c5-4cb6-4d9b-8b1d-ff2f98364c0f",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-Solicitation-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/6c73b0c5-4cb6-4d9b-8b1d-ff2f98364c0f",
+    "bytes": 244703,
+    "sha256": "db2eb7bfd3988f317f62c70b73cd7853dcb3fbc046ff3f176fbc9ade9b1afd8f",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/db2eb7bfd3988f317f62c70b73cd7853dcb3fbc046ff3f176fbc9ade9b1afd8f.pdf"
+  },
+  {
     "id": "6cba684f-62a0-479b-85b5-6cad74723d7a",
     "record": "https://www.portlandledger.org/public-records/59862239977558",
     "documentDate": "2023-09-05",
@@ -4587,6 +4708,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/187b1cad79c94a3a43066ed9eff0d7c7a6f628333cdea4a70520619f11c2e928.pdf"
   },
   {
+    "id": "831950a7-f245-4d06-b0e6-920d29fc21a4",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-B-Proposer-Certification-2026-12-22.doc",
+    "ledger": "https://www.portlandledger.org/api/record-files/831950a7-f245-4d06-b0e6-920d29fc21a4",
+    "bytes": 48640,
+    "sha256": "26e5b604ab40c50fd959b12727e3a9ca8264105a168c93ab2a0959292f2b1ee5",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/26e5b604ab40c50fd959b12727e3a9ca8264105a168c93ab2a0959292f2b1ee5.doc"
+  },
+  {
     "id": "833f02a2-2d5a-4bcd-b436-1cc259a8f167",
     "record": "https://www.portlandledger.org/public-records/0feb4a85-e4d0-4507-9176-18e82e22d449",
     "documentDate": "2026-12-15",
@@ -4772,6 +4904,17 @@
     "bytes": 506468,
     "sha256": "41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
+  },
+  {
+    "id": "89ffcea8-e66d-437f-a7d2-57b7338c4851",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-F-Estimated-Construction-Schedule-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/89ffcea8-e66d-437f-a7d2-57b7338c4851",
+    "bytes": 331510,
+    "sha256": "fb9eb8f97d12d386902a2a2f863f7414ca4d6fce59c5ad5dc2a2ea7fa094ff74",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/fb9eb8f97d12d386902a2a2f863f7414ca4d6fce59c5ad5dc2a2ea7fa094ff74.pdf"
   },
   {
     "id": "8a21c709-19a6-47ab-b554-287c09d81482",
@@ -6336,6 +6479,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/8785c2463ce8ccc73649d9688890f9a312d24e7b3d3552a694ff0c19146fc6d1.pdf"
   },
   {
+    "id": "b5cb6c7e-555b-4f79-9ad2-c68e7f181b01",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-C-Reference-Sheet-2026-12-22.doc",
+    "ledger": "https://www.portlandledger.org/api/record-files/b5cb6c7e-555b-4f79-9ad2-c68e7f181b01",
+    "bytes": 68096,
+    "sha256": "a927fccbcd06578dd18db5af0468d92aec021dea75e58aea64873c0f583091ef",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/a927fccbcd06578dd18db5af0468d92aec021dea75e58aea64873c0f583091ef.doc"
+  },
+  {
     "id": "b60532c6-e3b6-421d-9f34-96ed67fb29d4",
     "record": "https://www.portlandledger.org/public-records/61253639978458",
     "documentDate": "2023-12-12",
@@ -6455,6 +6609,17 @@
     "bytes": 1098481,
     "sha256": "dc14d2cf7c981b87cc68c565c82ba0ec62cf29f7456306000eabdb06ab77ba8c",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/dc14d2cf7c981b87cc68c565c82ba0ec62cf29f7456306000eabdb06ab77ba8c.pdf"
+  },
+  {
+    "id": "b9f97837-239d-4c75-86d8-7a655082fb05",
+    "record": "https://www.portlandledger.org/public-records/4972e7df-a663-5cc6-a7f6-266182932121",
+    "documentDate": "2027-01-05",
+    "title": "2027-01-05 · Intergovernmental Affairs Committee · 12:00 PM",
+    "filename": "PPS-Intergovernmental-Affairs-Agenda-2027-01-05.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/b9f97837-239d-4c75-86d8-7a655082fb05",
+    "bytes": 47321,
+    "sha256": "9fad243b28cacd9b98fc7ad14df4b6f00705c5fed7b3fdb1af553657a21205ac",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/9fad243b28cacd9b98fc7ad14df4b6f00705c5fed7b3fdb1af553657a21205ac.pdf"
   },
   {
     "id": "ba6477ab-6900-5931-b1e5-8e300a725c11",
@@ -7381,6 +7546,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/82ee46feeed8c6f0b2d6381a57276a0c2db3863efc5297a144e6e056f62e7544.pdf"
   },
   {
+    "id": "d3c8d112-796d-4ff9-bdc0-27839f6d6ed8",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-E-Bond-Audit-Excerpt-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/d3c8d112-796d-4ff9-bdc0-27839f6d6ed8",
+    "bytes": 253296,
+    "sha256": "dae8d6d9c10be1c287d8e39b30a5e60859f98c1a2b16183afbfcbfcae10b157e",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/dae8d6d9c10be1c287d8e39b30a5e60859f98c1a2b16183afbfcbfcae10b157e.pdf"
+  },
+  {
     "id": "d3fe76a5-e0ea-4d18-ada8-78ef7d7d316d",
     "record": "https://www.portlandledger.org/public-records/36124639974558",
     "documentDate": "2020-07-28",
@@ -7445,6 +7621,17 @@
     "bytes": 13270,
     "sha256": "95c1a11e9ce928abed9a1de3442166828eb71b977ef019660ad9a4d448adbed6",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/95c1a11e9ce928abed9a1de3442166828eb71b977ef019660ad9a4d448adbed6.csv"
+  },
+  {
+    "id": "d4e562e6-2406-4d30-8adb-e0e9c831e6d3",
+    "record": "https://www.portlandledger.org/public-records/6d01529f-d6c3-468a-83c4-8b9df4ee2049",
+    "documentDate": "2026-12-22",
+    "title": "Bond Construction Auditing Services: PPS RFP 2026-050",
+    "filename": "PPS-RFP-2026-050-E-Bond-Audit-Excerpt-Searchable-Copy-2026-12-22.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/d4e562e6-2406-4d30-8adb-e0e9c831e6d3",
+    "bytes": 2631088,
+    "sha256": "70ee738d98030d75e1b1584787fc9a3ab86f6b44eb4fcdfc6f5473db51d429a4",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/70ee738d98030d75e1b1584787fc9a3ab86f6b44eb4fcdfc6f5473db51d429a4.pdf"
   },
   {
     "id": "d532c99e-2ffc-4cba-955f-99789e30ea75",
