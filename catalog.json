@@ -220,6 +220,17 @@
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/41bd3ed41a97a2123c415bec1fd5e2fdd3db53616028c1ab37b23eab3d9278b5.pdf"
   },
   {
+    "id": "04cb445d-fd10-4c9b-b6b4-4410fad01df4",
+    "record": "https://www.portlandledger.org/public-records/4972e7df-a663-5cc6-a7f6-266182932121",
+    "documentDate": "2027-01-05",
+    "title": "2027-01-05 · Intergovernmental Affairs Committee · 12:00 PM",
+    "filename": "PPS-Intergovernmental-Affairs-Corrected-Agenda-2027-01-05.pdf",
+    "ledger": "https://www.portlandledger.org/api/record-files/04cb445d-fd10-4c9b-b6b4-4410fad01df4",
+    "bytes": 45893,
+    "sha256": "88696a6e150b95ce086205a2a8d83e92052fbe2c2875d6173dade3db61a6a74d",
+    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/88696a6e150b95ce086205a2a8d83e92052fbe2c2875d6173dade3db61a6a74d.pdf"
+  },
+  {
     "id": "04d70a51-8080-40e5-8bba-6d2a894c49ac",
     "record": "https://www.portlandledger.org/public-records/52573739976258",
     "documentDate": "2022-04-19",
@@ -6609,17 +6620,6 @@
     "bytes": 1098481,
     "sha256": "dc14d2cf7c981b87cc68c565c82ba0ec62cf29f7456306000eabdb06ab77ba8c",
     "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0001/dc14d2cf7c981b87cc68c565c82ba0ec62cf29f7456306000eabdb06ab77ba8c.pdf"
-  },
-  {
-    "id": "b9f97837-239d-4c75-86d8-7a655082fb05",
-    "record": "https://www.portlandledger.org/public-records/4972e7df-a663-5cc6-a7f6-266182932121",
-    "documentDate": "2027-01-05",
-    "title": "2027-01-05 · Intergovernmental Affairs Committee · 12:00 PM",
-    "filename": "PPS-Intergovernmental-Affairs-Agenda-2027-01-05.pdf",
-    "ledger": "https://www.portlandledger.org/api/record-files/b9f97837-239d-4c75-86d8-7a655082fb05",
-    "bytes": 47321,
-    "sha256": "9fad243b28cacd9b98fc7ad14df4b6f00705c5fed7b3fdb1af553657a21205ac",
-    "download": "https://github.com/PortlandLedgerPPS/PPS_Data/releases/download/ledger-0002/9fad243b28cacd9b98fc7ad14df4b6f00705c5fed7b3fdb1af553657a21205ac.pdf"
   },
   {
     "id": "ba6477ab-6900-5931-b1e5-8e300a725c11",
